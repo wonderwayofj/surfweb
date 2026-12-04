@@ -23,8 +23,7 @@ var TRANSLATIONS_EN = {
   "result_5": "🥉 3rd place in CZ/SK Surf Cup 24–25 rankings",
   "result_6": "🌊 Semifinal Bali Big Wave 2024",
   "goals_label": "What's ahead",
-  "goal_1": "🌊 <a href=\"https://cfsas.cz/kalendar/\" target=\"_blank\" class=\"accent-link\">Berber Cup 2027</a> – Sidi Ifni, Morocco, Jan 23 – Feb 5, 2027",
-  "goal_2": "💪 show up to a contest prepared enough that the only limit is my surfing — not fitness, gear or nerves",
+  "goal_1": "🌊 <a href=\"https://cfsas.cz/kalendar/\" target=\"_blank\" class=\"accent-link\">Berber Cup 2027</a> – Imsouane, Morocco, Jan 23 – Feb 5, 2027",
   "results_video_cta": "→ 2nd place Berber Cup 2026",
 
   "team_title": "🇨🇿 the czech team to ISA in Peru",
