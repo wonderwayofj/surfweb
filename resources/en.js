@@ -8,7 +8,7 @@ var TRANSLATIONS_EN = {
   "who_heading": "czech team rider<br>at the ISA in Peru,<br><a href=\"https://humanscollective.com/\" target=\"_blank\" class=\"accent-link\">designer</a> and <a href=\"https://linktr.ee/janvitek\" target=\"_blank\" class=\"accent-link\">entrepreneur</a>",
   "who_tab_btn_kratce": "In brief",
   "who_tab_btn_pribeh": "Story",
-  "who_tab_kratce": "<p>Coconuts in the snow made it to the Olympics — and a Czech surfer made it to the start line at the world championships in Peru. The road goes on: next stop is the Berber Cup in Morocco.</p>",
+  "who_tab_kratce": "<p>Coconuts in the snow made it to the Olympics — and a Czech surfer made it to the start line at the world championships in Peru. The road goes on: next stop is a contest in Bali.</p>",
   "who_tab_pribeh": "<p>I come from a small town called Svratka in the Vysočina region of the Czech Republic – a place far from the ocean. That's exactly why surfing always meant more to me than just a sport. It was a path that taught me persistence, patience and the courage to go after what I want.</p><p>Thanks to surfing I gradually travelled different parts of the world – from European coastlines to surf destinations like New Zealand or Hawaii. I've been self-funding my surfing all along, combining it with remote work as a brand designer and <a href=\"https://www.jdidohor.cz/home\" target=\"_blank\" class=\"accent-link\">entrepreneur</a>.</p><p>I spend most of my time training in Portugal with <a href=\"https://www.highintensitysurf.com/\" target=\"_blank\" class=\"accent-link\">HIST</a>. I compete in the Czech-Slovak Surf Cup and in 2026 I qualified for the ISA World Surfing Games in Peru. I feel a bit like the Jamaican bobsled team at the Olympics — coconuts in the snow. Funny enough, right when my nomination came through, I happened to be watching the movie live at a client's place — must be a sign!</p><p>Surfing is my way of discovering the world and myself. I love inspiring others – persistence and patience bring results.</p><p>Now I'm looking for a partner who wants to be part of this journey.</p>",
   "who_video_cta": "→ watch the teaser",
 
@@ -23,7 +23,7 @@ var TRANSLATIONS_EN = {
   "result_5": "🥉 3rd place in CZ/SK Surf Cup 24–25 rankings",
   "result_6": "🌊 Semifinal Bali Big Wave 2024",
   "goals_label": "What's ahead",
-  "goal_1": "🌊 <a href=\"https://cfsas.cz/kalendar/\" target=\"_blank\" class=\"accent-link\">Berber Cup 2027</a> – Imsouane, Morocco, Jan 23 – Feb 5, 2027",
+  "goal_1": "🌊 <a href=\"https://cfsas.cz/kalendar/\" target=\"_blank\" class=\"accent-link\">Bali Big Wejf 2027</a> – Bali, Indonesia, Mar 26 – Apr 4, 2027",
   "results_video_cta": "→ 2nd place Berber Cup 2026",
 
   "team_title": "🇨🇿 the czech team to ISA in Peru",
@@ -44,7 +44,7 @@ var TRANSLATIONS_EN = {
 
   "sponsor_eyebrow": "looking for partners",
   "sponsor_heading": "the more you give, the bigger your logo gets :)",
-  "sponsor_logo_note": "your logo travels to the Berber Cup in Morocco 🇲🇦",
+  "sponsor_logo_note": "your logo travels to the contest in Bali 🇮🇩",
   "sponsor_pdf": "📄 download the presentation (PDF)",
   "sponsor_body": "I've self-funded this whole journey so far, the world championships in Peru included. I'd love to head to the next contests with the backing of a partner who sees the story in this journey. Grab my pitch deck below, or just email me directly.",
   "sponsor_cta": "→ let's work together 💪",

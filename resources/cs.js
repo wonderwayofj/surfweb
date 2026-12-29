@@ -8,7 +8,7 @@ var TRANSLATIONS_CS = {
   "who_heading": "reprezentant ČR<br>na ISA v Peru,<br><a href=\"https://humanscollective.com/\" target=\"_blank\" class=\"accent-link\">designer</a> a <a href=\"https://linktr.ee/janvitek\" target=\"_blank\" class=\"accent-link\">tvůrce</a>",
   "who_tab_btn_kratce": "Krátce",
   "who_tab_btn_pribeh": "Příběh",
-  "who_tab_kratce": "<p>Jako kokosy na sněhu jeli na olympiádu, tak já – český pravák * (hříbek) – jsem se postavil na start surfového mistrovství světa v Peru. A jede se dál: další zastávka je Berber Cup v Maroku.</p>",
+  "who_tab_kratce": "<p>Jako kokosy na sněhu jeli na olympiádu, tak já – český pravák * (hříbek) – jsem se postavil na start surfového mistrovství světa v Peru. A jede se dál: další zastávka je závod na Bali.</p>",
   "who_tab_pribeh": "<p>Pocházím ze Svratky na Vysočině – místa daleko od oceánu. S bráchou si říkáme „* Svratečtí praváci\" — od tohoto potom slovo pravák (hřib, člověk na svém místě). Surfování pro mě vždycky znamenalo víc než jen sport. Byla to cesta, která mě naučila vytrvalosti, trpělivosti a odvaze jít za svým.</p><p>Díky surfingu jsem postupně procestoval různé části světa – od evropských pobřeží až po surfové destinace jako Nový Zéland nebo Hawaii. Surfování jsem si do teď financoval sám a kombinoval ho s prací na dálku jako brand designér a <a href=\"https://www.jdidohor.cz/home\" target=\"_blank\" class=\"accent-link\">podnikatel</a>.</p><p>Většinu času trénuji v Portugalsku s <a href=\"https://www.highintensitysurf.com/\" target=\"_blank\" class=\"accent-link\">HIST</a>. Závodím v česko-slovenském surfovém poháru a v roce 2026 jsem se kvalifikoval na ISA World Surfing Games v Peru. Cítím se trochu jako jamajský bobový tým na olympiádě — kokosy na sněhu. Vtipné je, že když mi přišla nominace, tak jsem ho náhodou viděl na živo u klienta — asi znamení!</p><p>Surfování je pro mě způsob, jak poznávat svět i sebe. Rád tím inspiruji ostatní – píle a trpělivost přináší výsledky.</p><p>Teď hledám partnera, který chce být součástí téhle cesty.</p>",
   "who_video_cta": "→ pusť si teaser",
 
@@ -23,7 +23,7 @@ var TRANSLATIONS_CS = {
   "result_5": "🥉 3. místo v žebříčku CZ/SK Surf Cup 24–25",
   "result_6": "🌊 Semifinále Bali Big Wave 2024",
   "goals_label": "Co mě čeká",
-  "goal_1": "🌊 <a href=\"https://cfsas.cz/kalendar/\" target=\"_blank\" class=\"accent-link\">Berber Cup 2027</a> – Imsouane, Maroko, 23. 1. – 5. 2. 2027",
+  "goal_1": "🌊 <a href=\"https://cfsas.cz/kalendar/\" target=\"_blank\" class=\"accent-link\">Bali Big Wejf 2027</a> – Bali, Indonésie, 26. 3. – 4. 4. 2027",
   "results_video_cta": "→ 2. místo Berber Cup 2026",
 
   "team_title": "🇨🇿 český tým na ISA v Peru",
@@ -44,7 +44,7 @@ var TRANSLATIONS_CS = {
 
   "sponsor_eyebrow": "hledám partnery",
   "sponsor_heading": "kolik dáš, tak velký logo budeš :)",
-  "sponsor_logo_note": "logo pojede na Berber Cup do Maroka 🇲🇦",
+  "sponsor_logo_note": "logo pojede na závod na Bali 🇮🇩",
   "sponsor_pdf": "📄 stáhni si prezentaci (PDF)",
   "sponsor_body": "Veškerou cestu jsem si dosud financoval sám, včetně mistrovství světa v Peru. Budu rád, když na další závody vyrazím s podporou partnera, kterému bude tahle cesta dávat smysl. Stáhni si můj pitch, nebo mi rovnou napiš e-mail.",
   "sponsor_cta": "→ pojďme spolupracovat 💪",
