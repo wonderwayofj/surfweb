@@ -504,8 +504,16 @@
       </div>
 
       <!-- Right: ISA opening ceremony photo -->
-      <div class="lg:w-1/2 w-full">
-        <img loading="lazy" src="Assets/isa-surf-champ-peru.jpg" alt="Slavnostní zahájení ISA World Surfing Games" class="w-full h-full object-cover aspect-[3/2]" />
+      <div class="lg:w-1/2 w-full flex justify-center">
+        <!-- Sestřih z Peru. preload="metadata" — 18 MB se stáhne až po kliknutí,
+             ne při načtení stránky. Poměr 9:16 je zarezervovaný dopředu, aby
+             rozvržení neposkočilo, než se načtou metadata. -->
+        <video class="w-full max-w-[320px] lg:max-w-[380px] aspect-[9/16] object-cover rounded-3xl bg-[#ddd]"
+               controls playsinline preload="metadata"
+               poster="Assets/Video/isa-peru-highlight-poster.jpg"
+               aria-label="Sestřih z ISA World Surfing Games v Peru">
+          <source src="Assets/Video/isa-peru-highlight.mp4" type="video/mp4" />
+        </video>
       </div>
     </div>
   </section>
